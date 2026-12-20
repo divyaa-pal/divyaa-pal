@@ -7,7 +7,7 @@
 ---
 
 ## 👩‍💻 About Me
-I am a first-year engineering student passionate about learning programming and building strong technical skills. I am currently exploring different areas of technology and aiming to improve my problem-solving abilities.
+I am a  engineering student passionate about learning programming and building strong technical skills. I am currently exploring different areas of technology and aiming to improve my problem-solving abilities.
 
 ---
 
